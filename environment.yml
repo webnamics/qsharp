@@ -1,0 +1,9 @@
+name: qsharp-env
+channels:
+  - conda-forge
+  - microsoft
+dependencies:
+  - python=3.10
+  - jupyterlab
+  - qsharp
+  - notebook
